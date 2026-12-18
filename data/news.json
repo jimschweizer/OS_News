@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:35:39.352Z",
+  "generatedAt": "2026-12-18T16:40:51.487Z",
   "topics": [
     {
       "id": "headlines",
@@ -7,81 +7,8 @@
       "category": "Headlines",
       "query": null,
       "feedUrl": null,
-      "items": [
-        {
-          "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5",
-          "source": "The Washington Post",
-          "pubDate": "Thu, 17 Dec 2026 22:48:07 GMT"
-        },
-        {
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5",
-          "source": "BBC",
-          "pubDate": "Thu, 17 Dec 2026 21:20:29 GMT"
-        },
-        {
-          "title": "Ilhan Omar’s puzzling deflection turns tables on Trump admin when pressed on sealed docs case - Fox News",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkZ3eDk1YmxmVjN0QWhxVjJuNWt5aGlkMVg2WVlQZUVURGlkc2h2N2dzbnVlY1p1eXBHVDZqSGJ5cDBwVmVhVlQtekszQk8tSVpnUWo3TS1ucFlBb2VDbmJMbGFqRm8xTkdocm9Jd3JyYjhJYWtydDB6Uml5RnJmcmM3eEFJeDFUVTBHWER4LUtmaE9SX0tnTnB2TUxhbmdqSjRtWXlzUlZwTEFJZGxmTUtYa9IBuAFBVV95cUxOTnNEMENsdHB2VG5WS0d2cTIxbm9pRlBNZzVuVTJLY29tUDdQMEtqQWtReDVXODZ1akE4WXkxNWJjMGlNM29zbVRRRXlnX05FTzRHV21qZUdvbzk4T183MXhZOGpvVzYxallmaWJSTlNVbjFaZ3RLcERWdVlzVTRBX2M3N2dWZFkwNjZ4Z1hGamhXaDlQMXR1M1RtanJGdXp0c19FWmZTc1Z0T21FdlgtejFrMDJlRGpn?oc=5",
-          "source": "Fox News",
-          "pubDate": "Thu, 17 Dec 2026 21:45:24 GMT"
-        },
-        {
-          "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai - AP News",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5",
-          "source": "AP News",
-          "pubDate": "Thu, 17 Dec 2026 21:41:00 GMT"
-        },
-        {
-          "title": "House ethics panel refers Rep. Andy Ogles for possible prosecution - AP News",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamtZdmcyRmFaVFloUVVIeExlcUpoQ0ZSQll4V3NsNnlHUDBzV1FGb0FuUzlaZDhwMXFrOHM4dUhlUl9fQUNObDVwaXpLNmRZa3dwZ1lmVkR4d29mMF9Kc2FJM2JiVGh3WndMc2s5aTd2amFfeDBoLVFlMXktWU1HUlNEZGZXdWxaSWhReE1uUjJEZFdOdE9JckloLUQ?oc=5",
-          "source": "AP News",
-          "pubDate": "Thu, 17 Dec 2026 20:38:00 GMT"
-        },
-        {
-          "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’ - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmpoUFZQTUMwTTNNU041ckNJcEpDTGNpLWtYS1p2c3RfclNlZ2hFYTN5ZF8tY1RYUVoydGlFR2ozb3VwZTRmR05xdm1LNDNFeU1KNC1FdmVUckNua2s3ZF9jRTZBTTNqT2dtTDhXVmlnNHpWbG1sMWR2QXRUMW5yZUZ3RS1FeWZnalFzYzZrWFpsTXhHYzAxV0NWUGhMS0hv?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Thu, 17 Dec 2026 23:22:53 GMT"
-        },
-        {
-          "title": "5 charged in massive scheme to sell access to U.S. national security clearances - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDhfSGVXQWQ2VjAyLWVTcmIxRlRCT2ZBT2RyVkZmTTJ4N2J0MzUwNk5keEpCR18xNFpFT3BEbWZfTDlod3FtdWZ3aUZuRW5hcWxXWEJhUHF6TFpMM3VxOFBEQ2ZRVnNxbnlHSjZteV9EN3psRkZubXRUQ3hNM25OT2JRb2RqeEo5UFBJVC1YYTMyU1VGUDcySjFFeW5TUGY5MGVMTHktS0ktMU1aUWtacUJ4ampqcDhkdGMydmRNM1V4VlBfZm9yMXFyUQ?oc=5",
-          "source": "NBC News",
-          "pubDate": "Thu, 17 Dec 2026 19:48:05 GMT"
-        },
-        {
-          "title": "More people leaving US than arriving in reversal of historical immigration trend - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUm53SG5kQi00ci1FZEVKSHZDNXhSUDBQeGVPQ0hCRGhTbVJyVVpuR3ZwQzdYRWZaX2tYZldzaHk2ektxUFZoeUlTNmQ2QWpxUGs3N0hydFFsQWVRVFVURExSdm01NnVaZExBRDVIOTRTRmFfSFl5WGVCeGgxRlhodTFfa0w0a2xCdTlrYlY0a0M?oc=5",
-          "source": "The Guardian",
-          "pubDate": "Thu, 17 Dec 2026 19:21:00 GMT"
-        },
-        {
-          "title": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’ - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDBjY2hiR3hzdDdXT3haVWhkbG9VQ1haR01ESW9pNVNMMFZjVHdWX0o5NVVIc3dRXzdzNW91ODdXMnA5c2N6NlVsbWVQaUotYzVnX1gycXBMN2h3cEp4YlpmQUlYNzQ1UDRQVGQwMUNpUkhUOGxwYldwWmxLemVhZ1B2ZGJuS3dPbGVtWmtncDhKNHdONDkzZUQ3OVlseU9nN1Jka3ZGbWZGa2xDVkt4WUhYRkxrZzZITUE?oc=5",
-          "source": "NBC News",
-          "pubDate": "Thu, 17 Dec 2026 19:58:25 GMT"
-        },
-        {
-          "title": "Dashcam shows one side of Olivia Kim Quinn shooting. What happened off camera? - Mission Local",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeG9hdFl6TnNCcWlYa3c3WW9TYUVKNm8xTFMzOTFZRG01OU1nUE4tazJJS1ZtSEtyLWZMQVpwT1JlVVVORVhjWkwydVIya0xTTjRMejRPUjA5X3BCaXlxeDBGVW5SNXlTUXFLY2Z4c1pvY0FuaFJUWmpHYXEzTVRRVWtuY3VydzRqQlpuWEVRd3ZUYWZNeXVldldveXhOZ3RPS0E?oc=5",
-          "source": "Mission Local",
-          "pubDate": "Thu, 17 Dec 2026 03:05:42 GMT"
-        },
-        {
-          "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHlicXMzb0lRcExQU2JMNXoyV21FbHZlUWUxY0QwS1c4NVhpM09Zd0dsUDJYakhLcU5nOTJpQ2VqWk9DdXN6allBZTZDUWZmOFJta0E3Z0lxUnN5aVhMeGFJSjhTNTc4Ni0xT3diN3ROTjhVcVA3bTNIUmlRZGJwWTR5SnNVT05mZC1VTjJFWQ?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Thu, 17 Dec 2026 22:44:53 GMT"
-        },
-        {
-          "title": "TikTok fined record $2 billion by EU over harmful addictive designs - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5",
-          "source": "Reuters",
-          "pubDate": "Thu, 17 Dec 2026 19:21:43 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "ai-tech",
@@ -89,81 +16,8 @@
       "category": "Tech & Science",
       "query": "artificial intelligence technology",
       "feedUrl": null,
-      "items": [
-        {
-          "title": "Is The AI Takeover Just Six Months Away? - The Atlantic",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYnRMNEFZNWs5clhXdTl2Q3BmSzhrbHRFaEFfc2FJX2szVW5wT0NJTDNFQVctd3BNeGtrNEtadEhScXRHaklzTzFWS3NlZ21reTR3YUVEUUl1TFd4WlBsX1k1M2w0aHJ5eU5uRlJXN3dpMy1vSmlRVlFtTlRSOWtvQXhxVEhSdw?oc=5",
-          "source": "The Atlantic",
-          "pubDate": "Thu, 17 Dec 2026 17:37:24 GMT"
-        },
-        {
-          "title": "These 10 charts show what changed in AI in 2026 - MIT Technology Review",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5",
-          "source": "MIT Technology Review",
-          "pubDate": "Thu, 17 Dec 2026 09:40:09 GMT"
-        },
-        {
-          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Thu, 17 Dec 2026 16:08:00 GMT"
-        },
-        {
-          "title": "Google says it will let schools turn off its AI features following a $1B settlement - NPR",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGUxeFR1UmViVGl4cVVPZ3p3ZUJZLVJPX3BFelBkdFJLMWJjTk9mVFRydXdzODZQeEQya1pPVzluRkZpeU90TzZyRS14WmtMY3JwUW5RT0txTDVQSktYdXY3dkpPT2tIbWRQS3RKWmgySmVra2NUcXFNYk1xSlVFNng3QTNZUl90NXBSYUJoWlZHTEVrQ1hnUWhPMUc3NHNZRG96ZjZyMklBVE1wb1BFM21YcVZUME91UXBZS0dpYTJvb25TVFE?oc=5",
-          "source": "NPR",
-          "pubDate": "Wed, 16 Dec 2026 22:01:42 GMT"
-        },
-        {
-          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HblJuaG9qX29XMlp5UUY3N2RLcldZRmVzZXJiTFNrdmtpeHJnYmtrYU1qTTQtQjVldHJtU0NaZmx3Tk91bjJ0eDc1ajM4VVE2RkF1S2U4RWlBSE0?oc=5",
-          "source": "BBC",
-          "pubDate": "Wed, 16 Dec 2026 21:15:58 GMT"
-        },
-        {
-          "title": "The tech that can see through walls - using just a wi-fi router - BBC",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXZBNDE2eXFQa3dvcjNNS3lmVnBDMEtERG1BMUVuTWhOUG9aaFF1RjJaWE1QMEhTSEJoV1ltSW5kaF9vQjduTUU1R0xRa1p1Ti1TUlVya21MLW9ST0dteGM3NFVTcW9adUdMdEdjcjVCNzR2NU9wa01wMUhHUWltQURjOFp5U19jeEtpT2gyYV9mbFJa?oc=5",
-          "source": "BBC",
-          "pubDate": "Thu, 17 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "4 states sue AI companies for more safety measures before 'high-risk' technology is released - PBS",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhREtTUHphNFhjMEU1?oc=5",
-          "source": "PBS",
-          "pubDate": "Wed, 16 Dec 2026 14:49:26 GMT"
-        },
-        {
-          "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over? - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYm1LeERvTUFZNndPU2xCT2RIVUY1QmhITnhZMDBBenRLX2I4YTRDS1dxNFNLV3k3ZGx2djk2WU9paExPTGE4MXVwOVEwM2xDeGtrYmdjN1hTM3BXbTVHVTJxMzl1TU1IMDNXTGZfTlhtcDdZTThZUkl6Zk1Nb2xtSWM4b0hlWTNtaUpBNWI5ZHk2TC00SmU3Vk4xdkt0UU9aMXliMDhFTnRJallMRTVxZ9IBtgFBVV95cUxPenNMM2pUX2JKS3ZXR3J1YW5aR0VDVUpoMGZvTnkyTGhlelN6RG9BaU5NLXM4ckZRQ2FsNTRKenZIUUp3UmtZSUtPbDlwTHNZMWdyOGtkY09NWUQ1MUJGMVdQcXcxam9hcG1wc01DUzhuOGRpbmVXV1BYQWV5b3ZQaHl3SVBjeXpkUHR4UHpsMGJ1TEVEZk5oVjM2bDRVR2tKeHRPNEpBZUpPUnh1cEFuRzk3eHkzQQ?oc=5",
-          "source": "Al Jazeera",
-          "pubDate": "Thu, 17 Dec 2026 08:22:26 GMT"
-        },
-        {
-          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IalJ2RmNXeFdyR3JKRzJHZmxRSk80YVJCVi1DWnJ1allJZXpBam9sd2c3WWVBQzVWOFQtaHRmQmxmdHlhcDJRUUNROW9yUFkwVWpWbFdzVnRGQTZaWGo3YnNJOHVuNUhoN05PeU5WNklhZGtnbW51MzJB0gF_QVVfeXFMT1lpV1FxaVdZQ0MwWW5pUUhMcllxOEgyOXp5THV2emwyaGR4T0drRnYwQTcwYjFDSENSSkJ2WWhoVFFjOGpXbVBjdmxGNjktX0FFWTMwZ2pEd2ROSTNwdU9jamY5NV9iT0JBSjlMQ0FCYXVrbndrb2xuRVNOOUd5Yw?oc=5",
-          "source": "CNBC",
-          "pubDate": "Wed, 16 Dec 2026 17:30:02 GMT"
-        },
-        {
-          "title": "Meta planned to scan and destroy books to train AI systems, documents show - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEhpZC1uWm14R2szQVBEMFc2akRadlNTV0NlZURKdGpSWkYyNFFKQTMtTFREb05tb1lXa3Byb3VBLThZaWdMZkJGbzhTZUl3bERuVl9YMV9PVkt1WVZ4Q2diTTZfSVVJUWFodjJwSTF6NHNfTmJteVlPQU9DNzdQRzNrWHVxWjhQTkFyZFpMNFRxQVpwUFRzOUV0SVFQSlBlajZvQmVkV3R5Z1o0RkhEeUVVNFM5c2hkSnRLLXBEWWUzQQ?oc=5",
-          "source": "The Guardian",
-          "pubDate": "Wed, 16 Dec 2026 19:48:00 GMT"
-        },
-        {
-          "title": "Here’s what people are saying about AI doomsday fears, which went mainstream in 2026 - AP News",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWdiWW1OSEJzMHBWYk56Y3hkdVJQREJfc3o2dE5tZnNUc2IxYkc2cHNMNGZmRVpITldnamU2Q2NiM1MxcHc2YmU5V1NEU3BYTW03NTJicTFpQjZFaVhUTjl3WEJiYVpJUVRmeXBIaTVveTdFQVlCdXpzelV3aHRaUHA4OWFoWmd2TEE?oc=5",
-          "source": "AP News",
-          "pubDate": "Wed, 16 Dec 2026 14:03:00 GMT"
-        },
-        {
-          "title": "Trump administration begins tracking how AI is transforming the US economy - WBBJ-TV",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOVFweGZGYVprbWZhT2Q2SnV6X21sdXhhVXhyOUNxSVpsYkU3UVJ6S1M2SXpidW5jN2wyaXNBMHBNX1Z0M2tDSDZrWTdvT2thd1dpd3dncGFmcUg1UjNZbWo5c3lJMnhReUQ1bk1sLWhGVTZvRXVLTlJtbTBYUWc3Y0RpQmpncUhaOFVhRFJmeDhLbG9CSU16VTFDWXVjQXhNaS1Nb1lkbFHSAbwBQVVfeXFMUGdxOTFiSzQySDZYYUU5RklfMnByY2FvdGNpOU4tdFdDb0x5a0xsVVpncl94dHN5cVFscGxGSFRuR21FY01IcmRsaF80UkhNd3pGcktpQm5vMjc0WGp1YVZHVEMtR3p5ZFU4QlpmX2pzZ19JQ0dlb2lyMUs3YWV5WGg1a2lpNmxBczAwNkhHNW40angxVGxiWFZzS3Nzb1BhSE5tZmFFcE52WTB1a1FjcGFFVzNjU0poMkVQVDg?oc=5",
-          "source": "\"artificial intelligence technology\" - Google News",
-          "pubDate": "Thu, 17 Dec 2026 22:41:00 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "quantum-computer",
@@ -171,81 +25,8 @@
       "category": "Tech & Science",
       "query": "quantum computer OR quantum computing",
       "feedUrl": null,
-      "items": [
-        {
-          "title": "Hackers are coming for quantum computers, warns the FBI - New Scientist",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTk4eFRCUGNsb3hMbnBVNDA1cVhfVGt0bVFreWIyTzR6N19YTG1ua1NSd1pZU2JLRkFxcXprZXo0blZhUFpPQWdEbnV4cHdVeW03LVl0d3kyRzY4UUJON2VtTDYyM0VvMXA3ZXg3RE5LTThuRzRkU3Fkb1lqWHhfVXhmYkdaby1ocWlyYzMzLVFwUFdrM3U5Tjc4MVI0dEJseHc?oc=5",
-          "source": "New Scientist",
-          "pubDate": "Thu, 17 Dec 2026 11:36:43 GMT"
-        },
-        {
-          "title": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer - D‑Wave Quantum",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2NVM3RxcFMxMWFlMWNyOC1XX1NjMGU2SHp1anQxSl94SHp0S1RjVWMwN09zUi1iOWhWMnNfdXR5OHRNQlF3NlVIbE0wek1HRUhYN2xQUFk3MzZGbEdzY0pvTHEwRi1vOXRKWU9lcENnb01QYWYyN2hNTFBUTmhsenlHWGJwU25YMlBKbVFrcjAzSjZCNm9jdTJtXzEycW8tXzRTOGJJV1NjX09Q?oc=5",
-          "source": "D‑Wave Quantum",
-          "pubDate": "Wed, 16 Dec 2026 12:03:33 GMT"
-        },
-        {
-          "title": "Extreme cold advance paves the way for interconnected quantum computers - Phys.org",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdnFuTWhhVm1PSGFwd3RCd0FFZ0VDQnpWYmpjRnZITVhoYTJJTGFlbzVtUmpyOWVxXzMtYy0tbHJqaXZMdXBvcTVQMjlGODdER0d4d0ZlWnA1RjN0MTBKRk1TM3hKeDFRb1FvaFlyTkprYXBYeTR0ZDBRa05aVGw2RVVR?oc=5",
-          "source": "Phys.org",
-          "pubDate": "Thu, 17 Dec 2026 22:00:04 GMT"
-        },
-        {
-          "title": "Microsoft backs $42.5M Albuquerque quantum center - Albuquerque Journal",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSVFRd1o4SERmX1ZPYV94Q2Y0SjI5SkZfb2FPbjBGUGxiUnh3Q2gyUU5UUVZmUVdGQXc5N3NUYlJOUWJ1RkV3V1ZJMEFPQkQ5bnlqNjVBVl9kaXd3RjBNRGc3RFV0N004RjZFR2tBMU8xTDVCSTRrRzg5cTNBUXJMWFRlWXNvOThMekY3WnRXWldnVGlDYnQ4dGNLV1lrUm9hY1EwcFhmVk9BS0NhWVdrSENQS0QyeUNydy1DS29kbURZakQ5?oc=5",
-          "source": "Albuquerque Journal",
-          "pubDate": "Tue, 15 Dec 2026 01:25:00 GMT"
-        },
-        {
-          "title": "Not IonQ. Not Rigetti Computing. This Magnificent Quantum Computing Stock Is the One I'd Buy and Hold Through 2030. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZXk4cXcySlZwQXBPNXIxTWJ2LW41WmtoOXB5Q3pUb3NNX0U5RHhhNEQ1TTQzV3BTUEI5WEpFUVhydzhoN2w2QVVoVVhqc0syVHlrbDlSYzA0VzNQXzgwa0NRM1I5SWc4TV9Yd21GT1lLTmZYN0lTLVliT0kyMVBNZFF6YTdiaWdfQ0JzM0RJX1hHUW4yOXozSllnWW5GRUVhMWYzTE1PTWc2SUZuOEVIUzFldmZEdTFPNUdtWW9xcmk3M2toN2ZQVTB5M1Bybm1pU0VmaVNSSjJXWW5uRlVraHVqaEZuQnlMaVFF?oc=5",
-          "source": "The Motley Fool",
-          "pubDate": "Tue, 15 Dec 2026 20:05:02 GMT"
-        },
-        {
-          "title": "Why Quantum Computing’s Promise Is So Hard to Fulfill - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONG9BZnZhcE9TaUowN2J1alRrQWxBVG5aVUtYelJBN21kYWR2MVpHRjNxX3NqUW1kTjBxeWEwNXpmWHl6ZjY0RnE5Sk5wWENoeGlOZDRtNGY4RkZySWdYLXZ6a1pKRVFVUTIwTnl4dDg1VUdGcGdsd0lnSjdHTnNlYmpfdEIzbzNhV2dFbVdLanBPTzQ5eEFER0JtMzBGaFlYM2tUTHlIak5LZVlWR19HUS1aYW9ESjNqSUcydE4yUENjUkQw?oc=5",
-          "source": "Bloomberg.com",
-          "pubDate": "Mon, 14 Dec 2026 13:15:11 GMT"
-        },
-        {
-          "title": "Quantumania: How quantum computers work and why they could threaten digital security - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnh3bU9CQUozbnViTUdMd2FLN3ZlbEx1eGxDX3RiWEdxcGZqZDhRbzg0UmFxbFduNmVxYThvN01faXFvNm5Eb2IzVDh3Sk9yTFAtU0xLOFltaUxIRlB1XzFTUXpYMHFheGpEcGd1d3RwWmFNOVVsc1B3YzliYTY2cTRjeVrSAYoBQVVfeXFMTnlRSWlmay1MS0lUVFA5TXJlV1FyLTBQN1FLRk5EN2RYTkxTNm5IRXFOdmo2aW54eGVtaXBac2ZtQ3dpTl9nTFUtMGpfUEswcHZiUnZQTVlNNFZaLW1zbEh4d1RQODYyZDdFMmRHdUtwdktzOWhfamhnYVNBbVZfX3RwR3UtX0ZLUVhB?oc=5",
-          "source": "CNBC",
-          "pubDate": "Fri, 11 Dec 2026 05:57:18 GMT"
-        },
-        {
-          "title": "Preparing for a quantum leap in scientific quantum computing | Newswise - Newswise",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXJIVzhDeXhVakRKZkViYlVaajJhUENtWFBqTEhoLXNWa3plaktPVS1oWkM4MFp1WmNEdG0xclZLYVRSRFdUbzh0ZERzSFBZVHAyZGJ2NGtybHdYcm9vb0c0VnVGSjlJY0xXQjJLUjA5THJFVzc4QjJRamw1QVJJazd3REJPODI3WUlITF92UEZwazNGTlBmUWFfSWhMLWw5blRrcVNMQ09xRFZjXzZCUGNqSdIBswFBVV95cUxPOXJIVzhDeXhVakRKZkViYlVaajJhUENtWFBqTEhoLXNWa3plaktPVS1oWkM4MFp1WmNEdG0xclZLYVRSRFdUbzh0ZERzSFBZVHAyZGJ2NGtybHdYcm9vb0c0VnVGSjlJY0xXQjJLUjA5THJFVzc4QjJRamw1QVJJazd3REJPODI3WUlITF92UEZwazNGTlBmUWFfSWhMLWw5blRrcVNMQ09xRFZjXzZCUGNqSQ?oc=5",
-          "source": "Newswise",
-          "pubDate": "Thu, 17 Dec 2026 19:30:00 GMT"
-        },
-        {
-          "title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers - The Quantum Insider",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVlBmWVVRWnNVdS1XWV9LTEVUUWp6ODB0aHNHTTctcWJsTHBPU250UFVXVHhtUUliZ1hFS3R4MUpLampSVWkxR3lNamhQWnUyRUI3RFZvVF9NUVpSY192RHA0b3MyZUJ0ZnpJNWtvNEhIQXdKZno2TUx4UThRaWlIY2wyV1haWmlTY2s2S29XLV9ET2NaaTJ0OHZSRm56Zl93QS0zRWphc0ZSMWZtLW1Fa0lNRQ?oc=5",
-          "source": "The Quantum Insider",
-          "pubDate": "Thu, 17 Dec 2026 11:57:47 GMT"
-        },
-        {
-          "title": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing - Quantinuum",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLVBMT2V4NXFOZWs2NkNuclFIOHpQdEVuTFc2ZDlhcDRoMzBtcjJwTS04Vk1oNkJpVkJSYnE3S0F1NFp5SVRPbmFpUWdidzB0MzFzNFkwdVQ2a3F0MTlkOXhhSkRQdDRBYk1ZeHRQLXoya0s1Z0NtQnEzWDU1ekJ5a09haDlQT0pDbUhsd0ExRjNRTE9GWjFfeHB6aldWQVl5MHF1ejVPV1hNVVB5X2VHbm1IYkFHaTg3WlUyaVJHendFTG8wNHNUVXN1eG56aXVTMjQyVzdxOTdpNkpEeklRUDlKUjQxNUdXS0RTN05sSXRsMzlaV0dBenAyOWJVZw?oc=5",
-          "source": "Quantinuum",
-          "pubDate": "Tue, 15 Dec 2026 13:08:03 GMT"
-        },
-        {
-          "title": "How to Develop Your Quantum Computing Skills Now - Built In",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mZ3VrYjlmV0IwdTZkMVhVaE53WDRpUlJDSjMxTlJ4cEFreC1vZU9sejFCYkUxS0JZZHdXQ0plTlE1dFhVNGZ1cWljLVp0bEZyM1pFTDNEWDN4a1VPYlJwQ09IX3g0eTlvaExYblQ5MGVzbmlXNEpR?oc=5",
-          "source": "Built In",
-          "pubDate": "Thu, 17 Dec 2026 05:26:02 GMT"
-        },
-        {
-          "title": "Expanding access for quantum hardware research - IBM",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rb3NPLTNWa0JiazdPLWlTRDZCSk9aVm9Fdm42ZlFpV0tlSHIwV1dtVEdGWVR2eVNvUDJVUnV4djRWamszdUFfNmRSa2s3U0pYS2ZnVnpJWQ?oc=5",
-          "source": "IBM",
-          "pubDate": "Thu, 17 Dec 2026 15:09:36 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "hacker-news",
@@ -255,76 +36,76 @@
       "feedUrl": "https://news.ycombinator.com/rss",
       "items": [
         {
-          "title": "Mistral 5 Nano and Flash",
-          "link": "https://mistral.ai/news/mistral-5/",
+          "title": "Long Live Anna's Archive",
+          "link": "https://murugappan.com/long-live-annas-archive/",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 18:33:57 +0000"
+          "pubDate": "Fri, 18 Dec 2026 13:33:32 +0000"
         },
         {
-          "title": "Bill C-22's passage is a generational mistake",
-          "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2/",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 14:24:52 +0000"
+          "pubDate": "Fri, 18 Dec 2026 16:04:39 +0000"
         },
         {
-          "title": "Keycloak authentication bypass/account takeover vulnerability",
-          "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+          "title": "Contabo got pwned. How bad is it? They'd like to know too",
+          "link": "https://chalmovsky.com/posts/contabo",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 20:44:55 +0000"
+          "pubDate": "Fri, 18 Dec 2026 14:10:45 +0000"
         },
         {
-          "title": "Mathocalypse Tracker",
-          "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+          "title": "Anthropic's Rattle Language",
+          "link": "https://github.com/anthropics/rattle",
           "source": "Hacker News",
-          "pubDate": "Fri, 18 Dec 2026 00:33:39 +0000"
+          "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000"
         },
         {
-          "title": "Goodbye Electron: Native desktop and web on Rune",
-          "link": "https://opencode.ai/changelog/v2.6.0",
+          "title": "Gemini Helium",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 15:01:06 +0000"
+          "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000"
         },
         {
-          "title": "1Password autofill leaked name, email and partial card numbers",
-          "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+          "title": "The Future of Libjpeg-Turbo",
+          "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 17:43:42 +0000"
+          "pubDate": "Fri, 18 Dec 2026 14:18:32 +0000"
         },
         {
-          "title": "Magnolia, a free post-quantum CA operated in Europe",
-          "link": "https://blog.magnolia-ca.eu/hello/",
+          "title": "Using Apple's foundation models in Wolfram Language sessions",
+          "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 20:30:57 +0000"
+          "pubDate": "Fri, 18 Dec 2026 13:52:56 +0000"
         },
         {
-          "title": "Internet Friends",
-          "link": "https://xkcd.com/3338/",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "link": "https://hamel.dev/blog/posts/benchmarks/",
           "source": "Hacker News",
-          "pubDate": "Wed, 16 Dec 2026 18:53:47 +0000"
+          "pubDate": "Fri, 18 Dec 2026 08:44:07 +0000"
         },
         {
-          "title": "Claude Conjectures",
-          "link": "https://www.anthropic.com/conjectures",
+          "title": "The Hacker News community in your city",
+          "link": "https://meet.hn",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 17:05:34 +0000"
+          "pubDate": "Fri, 18 Dec 2026 04:55:30 +0000"
         },
         {
-          "title": "Unshredding the Epstein Files",
-          "link": "https://thijs.net/posts/epstein-files-unshredded",
+          "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "link": "https://github.com/jonathanmuller/NoModem",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 04:44:07 +0000"
+          "pubDate": "Fri, 18 Dec 2026 05:40:48 +0000"
         },
         {
-          "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-          "link": "https://github.com/FedNazar/KittenRed",
+          "title": "IP address retention by ISPs approved in Germany",
+          "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 22:46:15 +0000"
+          "pubDate": "Fri, 18 Dec 2026 11:30:32 +0000"
         },
         {
-          "title": "Google Search now forcing login after 30 results",
-          "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+          "title": "Ask HN: Should HN have its own /meet page?",
+          "link": "https://news.ycombinator.com/item?id=50950472",
           "source": "Hacker News",
-          "pubDate": "Thu, 17 Dec 2026 00:17:40 +0000"
+          "pubDate": "Fri, 18 Dec 2026 12:25:18 +0000"
         }
       ],
       "error": null
@@ -335,81 +116,8 @@
       "category": "Tech & Science",
       "query": "climate change",
       "feedUrl": null,
-      "items": [
-        {
-          "title": "Ranked: The world’s most stable places to live as the planet warms - Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1ZvQ1Q0X2RGRlVVc0xHLXNMWUU4WXNHencwZ2ZrV0hDeUVHNnB3WlpBd29rU001Z1FFUnVVY0YtMElCZ2FMdkZjQjRXWlZyMG1hMnpGc0RReF9oS0o2aUk2bmFHSGVraUJKRkROUGRhRGwwcFBjWkNfT3Atb2VUZi1tbk43aVFzX1ZpT0xBb0xXRXg0bWxvS1VJbmVGdmVuT2VKVWlBZ1d3NmR5bmZROXRLa1VyTVlvMDBXSXhqN1luUQ?oc=5",
-          "source": "Euronews.com",
-          "pubDate": "Tue, 15 Dec 2026 06:02:04 GMT"
-        },
-        {
-          "title": "New environment minister appointed to tackle climate change challenge - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWMG1vTjJnZ0VVZF9sMldlcU5wdlFGRXFBQkJtdnRpLTNQTUxJcmhzeFpsVHZQclQtYnlvVUdUOU5iX0ZhQmUwekg1Uk5YYUxlU3ozQTNjRzlNaGc?oc=5",
-          "source": "BBC",
-          "pubDate": "Mon, 14 Dec 2026 19:30:30 GMT"
-        },
-        {
-          "title": "Is Climate Change Accelerating? - National Geographic",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1pJdFFYYjNyRTZzdkhiSS0tcWhzTTdPckFDOHYyZUZFazRCSzJJSVZLcHFKYTZyT3psVFZ6b2xrS0JzWUFuSmRsMXJnUU5HZjk4czdHZm9PcmhsNlVBUG13dE0wNXRfVnZWQXR2VTFWZ3dJRVpTcDlHczBzdks2VUpMNlE2bnlkLUpkZkhB?oc=5",
-          "source": "National Geographic",
-          "pubDate": "Thu, 17 Dec 2026 19:57:12 GMT"
-        },
-        {
-          "title": "Clean Cooking Eclipses Climate Change for World Leaders - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmRFZVQxQUJQdk01UXVRaWNwNUV3T0dIRHY3QnhoVWNTbWFTRkx5WVE0WmlhanZDTFF3Y05iRU9JampMaGt4anNCMUhIMzRSNG5zVi1qTVd6ZEVYcGVDN2l4MFcxbHlGUUswZW9RbE1oNlVLRTRYYUp4MVVyS3dWMmhPcS1HWkdzZmdLb0xwa1dxUmMtYlJVeG5tMkpod2VMSHd2SlVoVQ?oc=5",
-          "source": "WSJ",
-          "pubDate": "Thu, 17 Dec 2026 14:22:00 GMT"
-        },
-        {
-          "title": "For the first time, climate change was omitted from G-20 leaders’ declaration - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbnhWYkpuSm5WVU9TR3NtWlgwNlh4dTBsczVvY2w1YjdEZmJxNHlZZ2xPajI4ZGFPaXNvdWkyOHVxQjRQVE1JMnJmdVRQVmxHSUNLLWUySWZPUFZJU0FSdzU2R0xWa19sN2tTYWczVEF4OHc3YlVDY1VRdV9POWlZWGFUM2ttREpySW5mQmMwLS16MWVJUGtfaHhrTm55cXpMc2d5WWljSk1TTFFkSFE3OXNwU2VIY2hyekRyZWpwSHVvNWdCQkE?oc=5",
-          "source": "The Washington Post",
-          "pubDate": "Wed, 16 Dec 2026 23:47:21 GMT"
-        },
-        {
-          "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3UzNURBQVhORFpuV2VpNlpRMmMzb3dNNmhHQTREMW9YOWZWRGFwZllqZzJSbVYtZnZ1WTBRSVZiYV9SclpyRHloVFBXeVFob0xOdkpMaFJzZ0ZBeE54QTZXTWZ5aTVmSzFpbjd1NHBMbVpOdmtqbWFLZzRCU1R5b0N4M0w2bEHSAYwBQVVfeXFMT05zZUUtaFZwak93al9HczJhZmlTYkhjTlZsc0RfdlZnZkM1TTVpZ2RNcVhvZXpNdEhZRGlSUVhFRnhDd1BOQkdDSEFwX2YxNlM1T1JMWENlU29IcVN6OE1MaG1uejBCdldpOE5SN3Zldk9YQlJEa0U3bnhyZXJxZEhqbnh6d2pXUkc5UjI?oc=5",
-          "source": "CNBC",
-          "pubDate": "Wed, 16 Dec 2026 10:08:15 GMT"
-        },
-        {
-          "title": "G20 summit text drops climate change, Ukraine war in historic shift | Daily Sabah - Daily Sabah",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSkVzSFBhS1FQbERZaDJ1alR5ZDNLaDJPN25FekVIY29tRnhJRC1PUVdhS3ZOalFDXzNuYURmRy12YXhTZnZHNEQxU2FyTUlWVHFKWDZ4SXEzODJ4OV9XVHoyaTdlZnJLajFyYUozaERQU2RmWnhDVXlWWUFfT3RvdkNtMDUwd0FGbE1jMjBQQmFRSnc2XzdDbTNPQnhZTWp0RHhwN09SONIBrAFBVV95cUxOekFkTEMwMUNfYXN3QnZQR2FPTUdIX2lKU0ZjZHJBTVNPRFB3bHNreHpsM3ZYZDdQU3NtSmtKZGl3TzZ3Mk1pc3NQaFVyTGh2dlNzdlNORV80TUtEYkRleVg5R2JmTXJCT1pPT1lQTUprdUhvVmdaWEMtRkZMQkFzOE00VDI1eVQwaWF1RlhNeWF3dGJaaE5oUkhXSFluQWgzMTgxNzV1RGltM3ZC?oc=5",
-          "source": "Daily Sabah",
-          "pubDate": "Tue, 15 Dec 2026 21:02:00 GMT"
-        },
-        {
-          "title": "Artificial intelligence drives divergent emission futures - Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5",
-          "source": "Nature",
-          "pubDate": "Wed, 16 Dec 2026 13:38:34 GMT"
-        },
-        {
-          "title": "Study shows climate change is impacting tree growth in Adirondack peatlands - Adirondack Explorer",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU0JseDhadkxrQklvbFRIZU5HdWtCeWtrSDE5emZZZk51NDFGMUdkcDRqTWNOSHhTMTJzS21xUTZrUGpWZTUyTVExX2Z1WlB3emNwYkRVTkN1WVRlSV9ES3dfRFdRWUpHV0dMTWZfZlplMlY1N0dWLWtLMmVoUWVlcXNaSDVNUi1QamwwVDZJUXk1SDV1Qjh4cjhJTlFqVVRvUXFuTzlraTM0akZIZnBOcXZ6Q29VVklBcS1nbUJSQ2lRNlp6UlFtNWdQNA?oc=5",
-          "source": "Adirondack Explorer",
-          "pubDate": "Wed, 16 Dec 2026 14:07:30 GMT"
-        },
-        {
-          "title": "'There's no going back': Connecticut sees record number of ticks due to climate change - CT Insider",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWxSVWxKd2lIc2REdkE1LWJWakFzc0ZNbnprcGtGM1VLMUJDUDdIVUM3VF9kSE80R3B1dDRIY1c4dndkYVVBQm44TlJCTXJCTDcxTUhiT1U5bFM2ZGdQWXFZY2hlV2NZYjZqaUlTdmx6U0RiTjlKdWQtZldxb0lCMDJBYlZ0THJHeFdtVkczeUotNWNadmJ0N3hR?oc=5",
-          "source": "CT Insider",
-          "pubDate": "Thu, 17 Dec 2026 09:04:09 GMT"
-        },
-        {
-          "title": "What climate change can teach us about AI - Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHVhUHZEaGtrRGtoV2s2OW5iUUh0alhfM2JFMDhPcTZQWXNpaDJrMlJFM3gzNTJGeDhJUkM0TlJMWkRCUUhJSTZMUkZxa2UyZzZ6MEZaaDRLR0V1X1lRSTBwTXN3QWY3NU5KVFNFRW52SGxPMkdsTGhnd0tGOVF2Q1haejU?oc=5",
-          "source": "Financial Times",
-          "pubDate": "Wed, 16 Dec 2026 05:02:32 GMT"
-        },
-        {
-          "title": "Climate change is a cost-of-living crisis. Latina mothers in Pa. demand legislative action. - Inquirer.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnJtWnB1RlQwblpvc25ObWhhSDFzZWxjRUpxellTQVhsd1JoZTZtOWR0UlB3MmlZZmhqOHBwbnRVTHFtWEdBM1BLWkR3b0kyYUNtMWhyY3Iwb2FfaWd0SFRGMmtIaG1KVVd0RC16YW02RDZuZ3RjcHVFLXpxcXVzcC1CS3J0cGNjanZ2UFRnaEpJRWJvbUp2bzYybktPdm1aWDdVVnFLZWpQYU5EUUxYZ3J3?oc=5",
-          "source": "Inquirer.com",
-          "pubDate": "Thu, 17 Dec 2026 12:01:00 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "prepping",
@@ -417,81 +125,8 @@
       "category": "Tech & Science",
       "query": "\"disaster preparedness\" OR \"emergency preparedness\" OR \"off-grid\" OR \"alternative energy\" OR preppers",
       "feedUrl": null,
-      "items": [
-        {
-          "title": "Different paths, shared purpose: Brothers unite for emergency preparedness - VA News (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53bHRDWGhkN08yR0Y0b2Y5YWVkbjdsUHhST0w0QU5leWdEWENGNGlSZHlIbi1nNFVuSkpwcXB3NmVLVW55T01pYUFwa0RNTHlVVlptUGQzNGVBckN6YWx5QTJkaF94X0habWVhc2k5N0ZtODdrdVFRTg?oc=5",
-          "source": "VA News (.gov)",
-          "pubDate": "Thu, 17 Dec 2026 14:30:00 GMT"
-        },
-        {
-          "title": "Barbe student wins Congressional App Challenge with disaster preparedness tool - KPLC 7 News",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTW91Um8yTHUyMmQ3VDRWQi1xMHZiM0xKQjBWRWo2dUtMUTlsb3A0N3VFVElfOTc5ZUF3MERiQjlEd3RNQjduN2VyUjF2YUxQbHlmQk83Nm9HdUxHWXQ5dnV3LW9FMTA0eVpZR3V0ZXVxYzFEaUZEODF6SjNxZjNxaWs5c29nbkhqTGtLRkVuNTZtTDFxcjlxUy1EaEtIeFdvYlpUVWlZXzlhYzQ5ZG9qRWdtVQ?oc=5",
-          "source": "KPLC 7 News",
-          "pubDate": "Thu, 17 Dec 2026 22:57:00 GMT"
-        },
-        {
-          "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFY5TG1Ha1BsOXVHMjdBX0xBTFdNWWlqS1V6cjZiMHF4SThHY1dKY3E1M3RlSGZLZWwtckZYaDlINVhEZHl0cW9yUXpMVF90b0VETWdRaU9KSUVhUjdUMzZ1aWRTVmpreWRWMVlRUXBSVDhnSnZZSW5oVFhlalo3MllqdWRlMzU4REw2bU11dkRqeXB2WTRfUkNjNGE0Q0l2b3BsQ2VDUGp1Q1FXYjRxcUthVFBXZzRjalRjcl9MMHdCMjJ2aXc?oc=5",
-          "source": "Reuters",
-          "pubDate": "Thu, 17 Dec 2026 09:40:09 GMT"
-        },
-        {
-          "title": "Macon-Bibb County students showcase emergency preparedness artwork - 41NBC News",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUG05WGVES2RkNnZiU2tNZDJXeVNrSWlDNUFJVUktMnBjZFYzakFmeXd3d2hHcjNmY2RhLUlGbTdzNmRNalhuM2NlRkhzTFE0SHBMdUZ2Ri05QjNubTBiMHVNSWozelJjSGEySi1tQVFGVDJQUDc3QV9NVkNfSkhYeUszb3o0SWJSVGJ5Mm5sekJzc0E?oc=5",
-          "source": "41NBC News",
-          "pubDate": "Thu, 17 Dec 2026 23:13:21 GMT"
-        },
-        {
-          "title": "WHO launches HorizonX to test health emergency preparedness before the next crisis strikes - World Health Organization (WHO)",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUEtN0M1bEhoREpVZ3RDbG9TOTcyYndnaTVMY1pUOXJJU1J2UDF5MGlOT1ZnemF4MVFYTGlJendDQXRXcVpyZExxWWUwa19ka1pKVkN5WDdzYUZXMHp1dzR4bUJlU3hXZHBlTDZSb1pkV0wzSWNJcDhqSGhhYmVFeEZXUV9lQmFlQ1VGckc4RFVzUWEyTEhDbVdMbXFxOXJkLWIyb003WC1rOFBqbm05eFMwUzRwQ3lpU0FwdVhzTTh0Zk9tLVp3Q0xVTQ?oc=5",
-          "source": "World Health Organization (WHO)",
-          "pubDate": "Tue, 15 Dec 2026 13:29:11 GMT"
-        },
-        {
-          "title": "IAEA School Strengthens Nuclear and Radiological Emergency Preparedness in the Gulf - International Atomic Energy Agency",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFhaTkFOcFFETlJfNVVqYm5CLUtpdlFlQkFrSFJ1TllsUkJodWlsSGE1UWdfdU5pbFZuNTNvVlhMaU5jSGhrVS1fbTNYdy1pSldsWjFZQzZRbWtmMTYycXVLdVFlMEVuWG00T3RFai1jRl96eGJGSXNXNGR5S2NYNWxWZnRCNTlEb2lNd3JrSnNJVTRBakFCS3FWSmJfYlc4VGdSTlBSZlhzNGRGbXhYMlpWdG0wdVdZTmFlNw?oc=5",
-          "source": "International Atomic Energy Agency",
-          "pubDate": "Tue, 15 Dec 2026 10:01:30 GMT"
-        },
-        {
-          "title": "Eagle Mountain Council adds restrictions to alternative energy overlay zone - heraldextra.com",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0p2WGg0RUxCNWpEZll4WkFXV1FtU0NuU1J2Tk04SkI2YXlwSWFCdlhHTWNHdndpc2JmUkFpMGhKX2N4V3ppZkpiMlRmcVl6eWVxOFF0aGNZdllDWFI5VmhNRGJta0ZOV2J5RHM4SGJSVUNOam5ka0xLMnZBMjB3Y1VZNUhSNUhURDhUYU5UQ0JEU1FTOFJ1N3hFMUJrdzdlNU9ZTmdKMVZpbEdFSVVXNXhKMlF5cFg0QXRvYUpn?oc=5",
-          "source": "heraldextra.com",
-          "pubDate": "Thu, 17 Dec 2026 00:06:45 GMT"
-        },
-        {
-          "title": "Myrtle Beach City Government releases new free emergency preparedness app - WPDE",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1l4VmxmaDQtYURyY09iQllnbEhPSUNDWV9PT3h0clBGbjVieEpvZ2FIRkNCcWU3VlJ2Y3UxMzM4WVFZS3oxX0hFb3hfc3pMWkE3Wm1wdXNWWEJiUDZvc2xiZEV0bDBrTEg3UFk5dlA5aW5GTEV1M29tNndRR21JZjE3aEt3cjZmWWFTeEhGNTViaW11T0pkaF83ZnVNcldmdkxr?oc=5",
-          "source": "WPDE",
-          "pubDate": "Wed, 16 Dec 2026 23:15:20 GMT"
-        },
-        {
-          "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia - The Japan Times",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWJlUmpUZ1VfWE5tRjlnVWhkSVRJeXFrNnVMUDZRMll0WkRQQnd1XzBKbE9PRm83RGpuOXJsVzV5UENNb3dhTFNhZllvbmpzc3JFOEN2dUxocjhYMjlFMjBvVU14QmtST1JoTHdCQnBOSzBick00ODhSX3VraUEzR2F0SkpWSVhlNXBmXzNZYWNhS0pvd3Q0R09yajB0YWN3NjRYcm93?oc=5",
-          "source": "The Japan Times",
-          "pubDate": "Thu, 17 Dec 2026 08:40:00 GMT"
-        },
-        {
-          "title": "Raman Sworn In as Mayor, Issues Emergency Preparedness Directive - Palisadian-Post",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTmVCR28tX2wxZ215aUE0N1lRRUlreUo4MzFHUG5UeThHTFVJYk9YSzZjdkRFMEUxcm1DUFFiRmlkRDNUNjZpVlNWYjd3aHQwVl9rblJlYllCRmpfS0JsVmJYcjhVNmlPb2tEYWluWUxrT1hxZmFpVjlmZVQ2bWw4QklOMW1Rbzc1VFh5eTB3Z2FpZw?oc=5",
-          "source": "\"\"disaster preparedness\" OR \"emergency preparedness\" OR \"off-grid\" OR \"alternative energy\" OR preppers\" - Google News",
-          "pubDate": "Tue, 15 Dec 2026 02:36:31 GMT"
-        },
-        {
-          "title": "Should we all be preppers? - CBC",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMcUkxcU1QeGg1RzBlTUpPUkFTbmVtSUhrVnJ0VWU0RVV3ZUxmWGo4SEhYVVBsVlZhemtIZXdCeVZZQ09CNmxWODFDQXdMSGg4dzBjMmdxWWVoZw?oc=5",
-          "source": "CBC",
-          "pubDate": "Fri, 18 Dec 2026 01:29:51 GMT"
-        },
-        {
-          "title": "LA Mayor Nithya Raman mobilizes disaster preparedness ahead of El Niño winter - LAist",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdXNQZGJzMHdFWGlrR2hmcG50YzFUMklYYWhJRTJEZnl1c2VKVzgxeDZ6aU00cGd4cnMxSEFSNG9WbHNrbzViSkFBdWlVZGFCQW1OQzVEb0s5T0I4WWF4YkpORHlZYlFHaEs3bnhmVGZWb1gtZEVFMlI2cEpHaEIxOW9QcXJTcXlSWHF0d2xzdkIyVHNtU05DSEN3bFFhcWZKRFRXVV9PMS1kSG1jeXdYNlU2eEZ3X1V3NW1BOA?oc=5",
-          "source": "LAist",
-          "pubDate": "Mon, 14 Dec 2026 19:37:00 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "us-politics",
@@ -499,81 +134,8 @@
       "category": "Politics & World",
       "query": "US politics",
       "feedUrl": null,
-      "items": [
-        {
-          "title": "Is Turning Point USA at Its Own Turning Point? - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1dxVnp2MFNFOUs3VTZzeklyQWtuTUNuQmduMWdaMGo3T0Y2Tlh5bEQwblRJQi1iMGFtcWRmZkFSamxyaUlxZklJbkExeVdsR2Q1N2VIbjlCU0ZrNlNSTW9oTElUS2FEVUpmMG05enZSaUNhZ0cxOWpmWVVtVkFFVkdueG41X1hy?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Wed, 16 Dec 2026 10:03:36 GMT"
-        },
-        {
-          "title": "5 charged in massive scheme to sell access to U.S. national security clearances - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDhfSGVXQWQ2VjAyLWVTcmIxRlRCT2ZBT2RyVkZmTTJ4N2J0MzUwNk5keEpCR18xNFpFT3BEbWZfTDlod3FtdWZ3aUZuRW5hcWxXWEJhUHF6TFpMM3VxOFBEQ2ZRVnNxbnlHSjZteV9EN3psRkZubXRUQ3hNM25OT2JRb2RqeEo5UFBJVC1YYTMyU1VGUDcySjFFeW5TUGY5MGVMTHktS0ktMU1aUWtacUJ4ampqcDhkdGMydmRNM1V4VlBfZm9yMXFyUQ?oc=5",
-          "source": "NBC News",
-          "pubDate": "Thu, 17 Dec 2026 19:48:05 GMT"
-        },
-        {
-          "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNEdzTzNTRUF2MkRvNllEa1dhdmpHQVZnX0VSLWQyUVBXdEtHZEdqWHBHNWlucFBZRFUxbWNqTzlJcXM3dGIwMlM3TG1xY1pOaXdyMWs3Q01TT1U?oc=5",
-          "source": "BBC",
-          "pubDate": "Thu, 17 Dec 2026 10:12:48 GMT"
-        },
-        {
-          "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Thu, 17 Dec 2026 16:45:00 GMT"
-        },
-        {
-          "title": "High-level military planning is underway for a potential US operation in Cuba, sources say - CNN",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGZmbTF0T19KbVltYnZjUkp3QUxDNURGN3QxTVVQQzNSOWdzeWFaQTRUNWJkdUNSYTVRb2FFMzlBeFZVRVdJdjBmcTdTUG5WSTBJNWplX1JJUmstb1VjY05rVmxUcFdMR3h2Z0RxR0xJWHNpdTRGUmJUMGEtU0NhTWpoRzI4UU1MenZsejBR?oc=5",
-          "source": "CNN",
-          "pubDate": "Thu, 17 Dec 2026 22:36:00 GMT"
-        },
-        {
-          "title": "US politics live: Congress overrides Trump's Epstein bill veto and senators grill Lutnick - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPc0dNa2RzdmVOWG54dHlzUzhVWjFvaVBpbmhFTDRPdmgzaUQwcEV1TU5UaldBOTlOQ0tybjF0NlZ3M2lJTHNCRmhqcmR1dmR3Vmc5YmxfYnFyRUpXc0lrb0YzbmtVQWp1UlFFVHpEUFJEZjJFOWExY2JxV0hpV29BN2dYOTZLczhGUmdFSFZhalM2UEFQQW5sdG5odzk1N2p2MTNDaEZfbUdFSnY2U1lYYUhKR1oybzNkVF9YempMVThhZkVuWXVvdTNqRGdKNWwwUm1tQjg2QkRPalRWTDRCdGxuWDRYOHl1eWVtQjduUXdpTXJTbkVpbmVfdXVaZXVVUlpxWWtyNE5YMWJ3VGgyQlNIX1lQOU1zcm8zbVBLbVU2eUk0Wndz?oc=5",
-          "source": "Reuters",
-          "pubDate": "Thu, 17 Dec 2026 13:31:54 GMT"
-        },
-        {
-          "title": "Burnham under US pressure to hold united Ireland vote - Politico",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTluYUdNSWFWbjJNaDJSeGNiMFJ2a2F2dnhMaGJkTUxBSWxfTDBlSVdlZl80S0VQZ3VWOEJtVEFuX1ZTQ01XYTA4d2d5c1ZpcWZWa1B0TW12OURNbWZ4SVFoMHZTdUhvNmFLclpjd3F4VUN6M0owclpDS0U4eW9aTkotNUMzZTZTdDRiVTdQTUlsRGM5SXFqMU1n?oc=5",
-          "source": "Politico",
-          "pubDate": "Thu, 17 Dec 2026 15:27:00 GMT"
-        },
-        {
-          "title": "Pirro slams alleged ‘debanking’ over politics, religion - The Hill",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRHljMWpMWDlWM2g0bUM0Y19udUVfM3dzWHNyRUZmWUpIXy1hZ2VWM1habnh3dkhPN2t1aXV6NmVwOURNWEE1UHVENnNuamV1aEVpT24tX1VqU3d6TksyNjE3bUxZOWZobXZVQjJOTnk2SlZoUkQyRHJaRDFvYmQ5QVRPaUNWS3N3V0xqb1gxT3lfOE51OGYwM1BodlYtUdIBowFBVV95cUxOV1RDOElORmRRVkF4TlJzYllYNDh2eGhuZVNWZUphZEVPdjJRUTVoY0Jsd09YNWNGbno1bTFLMzZUTnRya1RGbXpJeEVtMzlwR3ZtTDg4S2NJYno0YlJEVTg2bGJNUGFpZENDb2psQkVJZjNvSVljWmlHUDlwNy1WOWE4cmUzcWRYVDduU29kakJ4bFVwZHlxSDhyTjA1czVlaHRJ?oc=5",
-          "source": "The Hill",
-          "pubDate": "Thu, 17 Dec 2026 18:51:00 GMT"
-        },
-        {
-          "title": "Trump’s Push to Install White House Ally at Watchdog Agency Collapses - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fM1R6UUtXNzlBZGlidFdaT3k0d2NuU05PdlpxeEZGbk5Mc1d5Rkl5cW0zRmxNeVQzY0dWTkVIaHc2SFZtcjd1bEoxRDJuVDM0ZGxkQTJfalJja29SRE5qU09WeDVzaXozSkFWR0hXZWY1Qkk1clM1VFI4WFhIZTA?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Thu, 17 Dec 2026 20:29:38 GMT"
-        },
-        {
-          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Wed, 16 Dec 2026 00:12:24 GMT"
-        },
-        {
-          "title": "Congress overriding Trump’s Epstein veto is rare moment in modern U.S. politics - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdW11VXAtYUp0eE5ZU2hUOE9icFMyS2ZCVmsxN0ZIdzMxV2doWlFxR1h3TldUa0JwekxYTVZWQjFEaDlFTU9ZYXNEU3RFeDBjRlNENkxOQ2Z5b1hYQ1I5U3cyT2FMVk1vX1FhWWdSVlR0LTVJYTNNMUN3ZXFhdlE3bkxuQlo0WVhHQlYxdTNFcUFZcDMtM3J1amI3WjZINFdONlFFYjJnUGxUZDBYaHpvekZIVVpsdmVPV3NTZkgwNA?oc=5",
-          "source": "The Washington Post",
-          "pubDate": "Thu, 17 Dec 2026 20:38:34 GMT"
-        },
-        {
-          "title": "Clip: What the new Israeli government means for Trump, U.S. politics and the Iran war - PBS",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdFhFSmpLRmpMSWVPYnFQRm5obnFoTHNQcUFnQXNWS2dFUDRwU294T2Y3ODJWTG9vcXBMZmN5QVVTdHZYVUxCTjRKTjU0LU56aTl3NV9CcmpoeE1MQms0dEtPVE0xVkc5VmlDRUJvZnlCWlhua0NTWk5xOXdQYnFPYWVLNA?oc=5",
-          "source": "PBS",
-          "pubDate": "Sat, 12 Dec 2026 01:57:37 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "iran-war",
@@ -581,81 +143,8 @@
       "category": "Politics & World",
       "query": "Iran war",
       "feedUrl": null,
-      "items": [
-        {
-          "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHlaQTRwMzBSR3pqaWhqRDV3VUtuWXVGTjR5clYxUmg5UnFSXzZMWk1DbHRRaWV5SllhTmZBaWNCcHNmc0JXZjRDYTVCaTRMVnVGajlZVUxhdWtnQU9WaVNPekNDN3RwQTI5aUFpQjNfUkh4M2ZOQzV3OE1JUW1JVHR4S00wdXB2TkhoOXhmZThmSXdXeE5RZnBKMGVLME01WmRnekpDSVBsLXM1TzZVQTJHYmpMbmphSGJWcGJmONIBxAFBVV95cUxQbTRCZHN1ck5xWWpac0pBSkxBb1cwdzlZdTVCWllLX0M0a0pLbmhQZ1dTVmVSQjlWME9aYXVZTFMwM1ozWWlDQnJsc2YtZmplQzZmR2xIQVV1d2NJU1EyMGU2UGJUdDJ1TTYwXzNjTi1WT0l3SGltQW1SelpON0FNMzZYY0ZxNi1uMHd5NXNsSnZDbzVIcWZWeEZrdTY1VjdsTkt3UjJ2cmphWHUtQlY3ZkF3cWR5NEMtTE1CRElseDF5UWVt?oc=5",
-          "source": "Al Jazeera",
-          "pubDate": "Fri, 18 Dec 2026 00:22:30 GMT"
-        },
-        {
-          "title": "Iran attacks most tankers in single day since start of war - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
-          "source": "Al Jazeera",
-          "pubDate": "Thu, 17 Dec 2026 19:48:29 GMT"
-        },
-        {
-          "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
-          "source": "CNBC",
-          "pubDate": "Thu, 17 Dec 2026 16:04:38 GMT"
-        },
-        {
-          "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWtBanE3ZVBYbVFQQXNwZFlkNm52YzhOR2hKTEFXTWRtX3B0MkxhdWJNc0FtSDdjeF9Rd3R4d2h1bTlMR2JtY09lSl9FZVAyMll5Z01zM01UZF9MVzhYU2g0MFJEVjgtbnZTbEdORUt1ZFh1cnQzbjMtZjAxQjgzOHJUQU9uTG42OFdMZF81Qy16dkUzN0I3ekhCeDFZZXAwenJOQXRpMTNRWEtMRzFOYWVKMzhkcVl3ejExUExVT2sycVZSWHBYZWhqYWxGZE9z?oc=5",
-          "source": "The Washington Post",
-          "pubDate": "Thu, 17 Dec 2026 03:01:00 GMT"
-        },
-        {
-          "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWElvMGZoVzQ3V2w3d1Y2WUVFc0t0dDZPNGRhUkc5VC1DYXlSaFBUX05kUjhQUnRhNVJEMGNSYm1LNkxYRVE1N3ViamhmOXo5REhrQmZEM2NBcklSZkczZUpQbGlVVkhoYlFqR01hakF5bEFaekRzV1Q2R0NNQzZITkR6ejdxV3BESV93alNpemNud2hoU3laOWdNejJnZGtfeXFKNmVWX0dSVjjSAbABQVVfeXFMT2FOaWt4clZWV05IY3hhNHQ2SEVUQlFhbFhOYldMU3k3MXptZ0M0R3BIVVZQM3lwVURyZk9lbkRIUGdWakt2YmtCWXVZY2J4N2J4UEF0UEt1NTdwSTZRUEpRM1JrcHRIbUh3S0lIUVhpWUxUYktzdmlYVWlvZ3k1a0xsQ3VtbzlwYmhqRFpoeHU1enhnTlIxbDRGQTB2NVgySjVGNHo4cTk5cDJsTUZEWDI?oc=5",
-          "source": "Al Jazeera",
-          "pubDate": "Thu, 17 Dec 2026 20:37:08 GMT"
-        },
-        {
-          "title": "'Human Shields': Report Finds US Military Unlawfully Moved Troops to Civilian Areas During Iran War - Common Dreams",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UdFBDWlY1Tm1SVVZXS0llaUoxX2Vyc2xLREVadVVsM252UkE1cU9pamw3N00tY2xjc2ViNFRyOXcwcUdNRUd4MGp3MUlZRDk5WVBVYUFwX3JxWE5idXp3VQ?oc=5",
-          "source": "Common Dreams",
-          "pubDate": "Thu, 17 Dec 2026 13:21:24 GMT"
-        },
-        {
-          "title": "‘This isn’t what I want to be a part of’: Air Force officer leaves military over Iran war - MS NOW",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9USW5hWlFFcTVhYVdvZGpUMHlkS3pJdXN4OHdYQlNBWE93UzFIbHpfT19RRzE2NnVsdEd4Q0dMOVQ3Sjc4bHNJSlFLSmhrSnREZEJPeTlkYWtxWHBzMi03REpSOWdGOWhHNG1ScC14dlR0Szg?oc=5",
-          "source": "MS NOW",
-          "pubDate": "Thu, 17 Dec 2026 04:06:00 GMT"
-        },
-        {
-          "title": "Pentagon approves first conscientious objector discharge of the Iran war - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
-          "source": "Al Jazeera",
-          "pubDate": "Wed, 16 Dec 2026 21:11:16 GMT"
-        },
-        {
-          "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector - The Intercept",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHhvQ1NYWS1VNThGQk9xVW55Tk1EeFM3a0kwaUJxa3JhOThJR096QnVwemswSEpuU1VfU0x2VnFrbW9nUmNSV3VtX09Sc0h2VEJ5ZGNXWWJnQUhwSWhwRUF4WjNXWUM2aGUxVFRRN19CZEZHVTJYZEI1U1lYX0hqRzRRMVdGaGtKdkhWVjRWNkdYR1E?oc=5",
-          "source": "The Intercept",
-          "pubDate": "Wed, 16 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "Iran says it has begun to break the US naval blockade: What are its options? - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5",
-          "source": "Al Jazeera",
-          "pubDate": "Wed, 16 Dec 2026 12:39:13 GMT"
-        },
-        {
-          "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Iran war updates: Children among casualties in fighting near Yemen’s Taiz | US-Israel war on Iran News - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR?oc=5",
-          "source": "Al Jazeera",
-          "pubDate": "Thu, 17 Dec 2026 13:45:57 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "ukraine-war",
@@ -663,81 +152,8 @@
       "category": "Politics & World",
       "query": "Ukraine war",
       "feedUrl": null,
-      "items": [
-        {
-          "title": "Russian Offensive Campaign Assessment, December 16, 2026 - Institute for the Study of War",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEUyRkx1d0RNUHpDYU5PcFJRMTViWDJxRW4zeFp5MjVjWl9yQ1A3S1BQNHNYWDBKRkluWmVXWmdlUHpUdjFlbVBKd1VSTklNbUpQMkYyZmZYcUdQQTl3VUh4Snc1TkE0R0JwWlBiRzgydnRJTWVMdW9QcmpkQS12ZkJUcDNCYU1VYXQ3TXotWXhMVGpENXktV3loS3lHWlJuVkE4aGZQbHR4NGtK?oc=5",
-          "source": "Institute for the Study of War",
-          "pubDate": "Thu, 17 Dec 2026 03:30:35 GMT"
-        },
-        {
-          "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUw1Z19pMlNsMWZMOE96WnpJdnVzM3pTNHM4ajVRdDJpZ2JBYlhBcmRQY2JUX1F5cFhuZVJKQzBQRWxualVzNWc4Y2dBWlBSV2NxYUh4N21nNEp1TE5XWWZxRzRXY0FKaE5naUNCMUFsRHNjSVIxelM1a2dGZ3hYX295UzN2T0U1TW9DLVlaQlJlT3FrdzVxNTBqY3c3dWluWktrM05sUTVaTGlZZUliSWl4MjIySFA2cGZwOHNpVzBBU1ZPQ1I2cXBudFo?oc=5",
-          "source": "The Guardian",
-          "pubDate": "Thu, 17 Dec 2026 18:31:00 GMT"
-        },
-        {
-          "title": "Ukraine-Russia war latest: Putin ramps up threat to Nato with pledge to expand military and nuclear forces - The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0V3V1BGQVpFQkJSdVpCU0ZEZHRWeTdNQ3BmQlV4dDRHa2IzWWxDcDVEOHFwdjZNQ1VfTkNHT01mZWZ4U3JXMzNXMEMzSmJGRzdncDVsQUZlTTBYN1pmVDhUYkljNnFSV056Tjh0VXNlT0s4WnF5UFdHSFBkSlMzTzZ1MnB6R29vVEJSZm5XYTBNX2kwcVhJZjZYZUNYLV9ISjhnNGZVTWwtRVBiRnNXdnRUN2dsNVlXNUE?oc=5",
-          "source": "The Independent",
-          "pubDate": "Fri, 18 Dec 2026 00:53:05 GMT"
-        },
-        {
-          "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVBUb1Q4WHB6aTFuZWxDbTBYUm5ZbGlUUEhuRWU2NFpYVzc5cXhkRkZ6RGItclpNd3lMeHFQN2xmQmJBZE1paWdPQlJ4ZEY3amQyUllTcWVfUzBMcUEzVTFpcTM3VWMtd2hhZjlIaEV0b2Q3UXQ3dkFsZGt1Z29zMEJWcnVwdUxqR2V0YVpVcA?oc=5",
-          "source": "The Guardian",
-          "pubDate": "Fri, 18 Dec 2026 00:49:00 GMT"
-        },
-        {
-          "title": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\" - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajJoMVVZOEZmcTVRelpnQTBGUk9wRnVyaklNeExLZkJSNncxckhqOXl1Y0g5MFk3QUJOQ2MtdzlJX1VOOG5LRVNjdWgta09pN0R1VDQ5ZkozUzNOU3BWSHhfMVg1MzEzOE1mSFBlVUNFRUZfTkVUUC1kUWlONktBbV9B?oc=5",
-          "source": "CBS News",
-          "pubDate": "Thu, 17 Dec 2026 11:30:09 GMT"
-        },
-        {
-          "title": "Russia and Ukraine Swap Record Number of POWs - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORC1rQi1NQmJZczQ5MWZFQXROVGFobTREcjRUdEVqY1lRbUV4T0lnTlZ2VXVIVTl0dXJpNlo3elFNQ3pNdF9Eb1Qxd2NFMEZCWXBDR1ZQV3JaTHlyTHk0a2ZBemlMamNRV202YTNNbnhMYlF5TnlybWxXQ0hZNm5OMF9QOWZnODNVYU9vcDJxb3RWSzA?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Tue, 15 Dec 2026 18:34:05 GMT"
-        },
-        {
-          "title": "'They treat us like dogs': Ukrainian POWs recount Russian captivity after historic prisoner exchange - The Kyiv Independent",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWV3UHNNWHJNLWlnS3BURlFTcXRkbG5OajFfMjd3emVibzhYX2NWWVowc3Axd1YwanQ4c1ZudmlWYVZYRFFaVHBjdlQyc2FBWG5VOGNBY0xqRzNLUmRWZi03S0hMQUVXZzNfOW53M0xnZUIyUWFLb0RQYWRKWi1yX3NPWVk4WUc5TTBnbS1nNU13azNmcXE0a1V5dXByMUJUaHZabV9ZSEItUGo2OXl0NlRSRkRKZU5ndmRjUXY1alBrelVU?oc=5",
-          "source": "The Kyiv Independent",
-          "pubDate": "Wed, 16 Dec 2026 22:53:09 GMT"
-        },
-        {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap - BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6STNoT2NEYnNNV1Z3OHlRb19CLUk0NWVySjBqUy1jR1gwNlRtYlJlZnJhTTRUYzk1V09sYUlBSG5PX09zcWExcHlrVzJQUFd2bzZ4UGVqcWNCcGs?oc=5",
-          "source": "BBC",
-          "pubDate": "Wed, 16 Dec 2026 14:22:58 GMT"
-        },
-        {
-          "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0MVktNWlHaWhQWksxSndJSEE1N1YzanZoSzlOVkhGeTdraXRLSFNUMzF5TDlQaHp4LUVOTUZTQklMUklSYW1adHZxa3otTHpSdXA3QUNXZFFxZEc2NXlrejJZNEhHZjJuM2VNdzhEVmpZWWpZdWtxczd3QTlzak0?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Thu, 17 Dec 2026 15:00:04 GMT"
-        },
-        {
-          "title": "Opinion | Ukraine Is Our War, Like It or Not - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Idnc0cVZoS25BSmxIMC1ITm44UUlvTTY3ZXowbEVzLThfRWo5dXc2cFMyNEdjeVd0ZGNkaWFKMGJIb0tvdDdzQlJ6THhHSmp6V3E3N1M0YjZpeXluWWg2b09uR2g5OGlnUlVNc1BTWXhPYlVnR0g4X25B?oc=5",
-          "source": "WSJ",
-          "pubDate": "Thu, 17 Dec 2026 21:44:00 GMT"
-        },
-        {
-          "title": "Ukraine disrupts production of 250 Russian Iskander missiles, all planned Yars missiles, General Staff says - The Kyiv Independent",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmNxTTI1VFNycFladm5BQ1VwY1JQMWg4eGxjcVRCcV8wVVZvcWNVZVhJcWhQRy1IcjNuZ0ZpdXEwbndETG1JbkZZX3A2ek00czdqaXY5eHV2ZmloVzl0ckQwQTZhZ2JmMGRTMmZ2X3dzTGNBTG5aT3RZZ3QxTjUzOV9PejhfNFpXSzczaE5iYlVLMUJOOV9Dc2Y1TUlOMTRuQUJScHdYSl80YUpFQk5hbVBreGNQZTNmT0k5ejNkU1NOLXktTmdVSnd1ZUdHR3NTS2pXTC1jbkpyUnNnai1kUEE3R1ZfYTZ5?oc=5",
-          "source": "The Kyiv Independent",
-          "pubDate": "Thu, 17 Dec 2026 20:03:53 GMT"
-        },
-        {
-          "title": "Utah governor disagrees with Trump's rhetoric around war in Ukraine - KSL News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWWdocHdFdW1Ha0FXVXJoOUtiTzFHdldoMTJLU3ZlRDBldWFVeUN6SFE4OE9OcWlTUnU3TUJ5eXFKVGtxVlBSdzFZaEVFOVQtY05EOGg5S3ZKUkFZbWhITDItejJhb1MtUnpPWHpuTWFONFVMLUNIamdXUzFBRWtlT0M4ZkhkRld3a1hKU2gzdEdJY3VCcl90OXVZLXdPM1NmeTFFRnZ3?oc=5",
-          "source": "KSL News",
-          "pubDate": "Thu, 17 Dec 2026 21:39:19 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "us-midterms",
@@ -745,81 +161,8 @@
       "category": "Politics & World",
       "query": "US midterm elections",
       "feedUrl": null,
-      "items": [
-        {
-          "title": "The Democrats’ Midterm Wave Was Even Bigger Than It Appeared - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakg0V29fY3BzN1Q2WXMxZ0dIcnc0aGtyRGwwY0Zia29YY3V5OW1YeTBPX1V2cnhaVXgycmFZMlN1dlFmR09JRlNySU1YY04zb3NLNE5ReTlMYnA0Tl80b0s4X2tWTU5HZHlObm16SExtSWNOWk9iZzFaWldORHl4SA?oc=5",
-          "source": "The New York Times",
-          "pubDate": "Thu, 17 Dec 2026 13:56:00 GMT"
-        },
-        {
-          "title": "Call Mar-a-Lago: Conspiracy theorists still think Trump can overturn the midterms - Democracy Docket",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObXI1ZW1GSW5ES0hFbWxxTzF6TWdKYUJoMVhrMWVWbEFjcTBmY1NKTlZ0Zk10M01sY3BwUk1abUlmS05CT2xkSVRULTZpTG9LTTFnN19iMlVzM2tkd2QzYVJmMThnR2JLNHV1VmUzT3A1dDhLcVNJa3o3RzhXcXdGd0JEWTg0bFRiMENKVDR1ekM3ai1tWFozVGd6RG9MWTFVakNWVjcwTTZfVld1VklXTlptVDVkdmE5VWZjMmUyNGQtVGs?oc=5",
-          "source": "Democracy Docket",
-          "pubDate": "Thu, 17 Dec 2026 18:54:15 GMT"
-        },
-        {
-          "title": "Alaska says no criminality in same-name US Senate race investigation - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGh0ME1qZ0pDT0M3UU02ck5GWm1BLVJ1LWJ4RktfVnZvSk5YLTFpYlRYdWhYbzZEMjZZZ0Z2YmZmR0dfLWNjRFhETVlBblVKemFCRXhhQzRJOExUVkpMUHV5RVRTd1FQR2J3dVB0SERyWDlLRVpPOVdyNnVkU1lpUHA5UHJYY2RDcS1XWnlKMFZNeC1UT2ZLOGlaVVYzWVp4SWdSZjVaZzYyVXliWm5J0gG0AUFVX3lxTFBGOUFGYmtLcWRoeFdTUmVtdk9IZ0lIS1hNdW1uUk1FRnNsVnBEX1Z2WXhiSFd2LXlRQ2x3aFRyel9NS25BOHd1cWxrSGxwdGdINDVXMUpPVjRDU3RpeElraU9ybDJnZFZGRGxUaFJaRHJDVUl2LXlnbDN4X294VzB1TU1vYUI3cVdkSE9tQks3cUJaZjVXVHhtNzFSQ2YzTFJNelJRaFJjWnpoTlhaU01jdlh1UA?oc=5",
-          "source": "Al Jazeera",
-          "pubDate": "Wed, 16 Dec 2026 20:39:06 GMT"
-        },
-        {
-          "title": "U.S. Governor Midterm Elections 2026 Live Results - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wQUE2cGNNcnF4N3EzcnJRd3BXN2hTS00wUTBZNndsMGdhUGVUN2Iwa1lqRVNwWVdYaGNfMzhWNWtYS1k0M0xxSzhlYXFtVGptalNQNFdHUFVCQ1N2LTcyeVEzRmE5cmJaYUYzNUdkMGpNQQ?oc=5",
-          "source": "NBC News",
-          "pubDate": "Mon, 14 Dec 2026 17:59:42 GMT"
-        },
-        {
-          "title": "U.S. Midterm Elections Augur Oversight Shift - Arms Control Association",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5",
-          "source": "Arms Control Association",
-          "pubDate": "Thu, 17 Dec 2026 17:03:44 GMT"
-        },
-        {
-          "title": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-          "source": "NBC News",
-          "pubDate": "Thu, 17 Dec 2026 18:00:24 GMT"
-        },
-        {
-          "title": "What to expect from the 120th Congress starting in January, led by Democrats - PBS",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUt2eUl4UFgwR0FfS3NKTlZvbGYyNjBweVdyeUduZGR0WU9pRDkySFJNYXU2LXFmTGsxbXVNNENRSGpkbUJMZjhpWTg2SzJXNzluNHliX0NmQlJMbFpXcV8tNE5JTmNaczBNWDdiSnpqZzNQYy13Ykt1ZVdSUm5UTjRTbVlKNGl3NEdPZGZrbXZwQ1kzajkwZWlfdVVSMGFLRHVUQ0hreDUyUF9sMG5mNGw0QQ?oc=5",
-          "source": "PBS",
-          "pubDate": "Thu, 17 Dec 2026 21:11:17 GMT"
-        },
-        {
-          "title": "2026 U.S. House Election Results - AP News",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5",
-          "source": "AP News",
-          "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Election effects: How the 2026 midterms changed the US state attorneys general landscape - IAPP",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTElpSlpZSlNJTVREUW9GWElvYndsQ1JFc3g0TktVLXJmZDhQR214YURzcUZJci1vNVFPSGw2NFdMZjhKSnUxcW04RlJZVVRNdVdoVXJ0a01qNGtELWJjaWJ0dHNKT2NwV184bDhGei13QmJnemV1d2N0VldaMTB5bHNkV3M2eU50WjBTc0lvLUFsMG9NQno1clZ4YkZQN2xQMUJldG90OVViWEJ4bHI3TA?oc=5",
-          "source": "IAPP",
-          "pubDate": "Wed, 16 Dec 2026 16:57:51 GMT"
-        },
-        {
-          "title": "US midterms 2026: live results - The Economist",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5",
-          "source": "The Economist",
-          "pubDate": "Tue, 15 Dec 2026 21:14:00 GMT"
-        },
-        {
-          "title": "Tracking the 2026 Early Vote: Midterm Election Results - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
-          "source": "NBC News",
-          "pubDate": "Thu, 17 Dec 2026 22:00:21 GMT"
-        },
-        {
-          "title": "Rule of law: recent elections show strength of democracy in the face of ‘strongman’ regimes - International Bar Association | IBA",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkNiRFFhejhnWmxnVkJRMThHeEo5Qml5VFlLbWFKS0hfRVAxdnFBRXFXWEF3ZktXdm5yUjVxeE4tWkZZUDE2SzBRb1ZzN3BJWkx0WHZQUmFXR3BfQ1BYb19WU08weFIwdmQ4T3VCaUFwUE1ZMmY5MHB6djdHazlnUWNjbWVkamVPMGtsWUxIYXpfVFRqQl9KZlJwVG9nQlFWUHFZMnQ4UFA5ekdibFh6VA?oc=5",
-          "source": "International Bar Association | IBA",
-          "pubDate": "Thu, 17 Dec 2026 10:51:37 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "Status code 503"
     },
     {
       "id": "fox-river-valley",
@@ -828,7 +171,7 @@
       "query": "Fox River Valley Illinois events",
       "feedUrl": null,
       "items": [],
-      "error": null
+      "error": "Status code 503"
     }
   ]
 }
